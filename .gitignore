@@ -1,0 +1,28 @@
+# Private/local registry
+.verdaccio/
+.npmrc
+release-tools.cjs
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+tmp/
+.nx/
+.angular/
+coverage/
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.vscode/
+!.vscode/extensions.json
+.idea/

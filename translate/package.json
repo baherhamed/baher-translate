@@ -1,0 +1,38 @@
+{
+  "name": "baher-translate",
+  "version": "1.1.1",
+  "description": "Lightweight Angular translation library powered by Angular Signals, built with Nx and tested with CSR and SSR.",
+  "keywords": [
+    "angular",
+    "angular-20",
+    "translation",
+    "i18n",
+    "signals",
+    "ssr",
+    "csr",
+    "nx",
+    "standalone",
+    "typescript"
+  ],
+  "author": {
+    "name": "Baher Hamed",
+    "email": "baherhamed@gmail.com",
+    "url": "https://github.com/baherhamed"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/baherhamed/baher-translate#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/baherhamed/baher-translate.git",
+    "directory": "translate"
+  },
+  "bugs": {
+    "url": "https://github.com/baherhamed/baher-translate/issues"
+  },
+  "peerDependencies": {
+    "@angular/common": "^20.0.0",
+    "@angular/core": "^20.0.0",
+    "rxjs": "^7.8.0"
+  },
+  "sideEffects": false
+}

@@ -1,0 +1,79 @@
+{
+  "name": "baher-translate-workspace",
+  "version": "1.1.1",
+  "description": "Nx workspace for @baher/translate Angular translation library.",
+  "license": "MIT",
+  "private": true,
+  "author": {
+    "name": "Baher Hamed",
+    "email": "baherhamed@gmail.com",
+    "url": "https://github.com/baherhamed"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/baherhamed/baher-translate.git"
+  },
+  "bugs": {
+    "url": "https://github.com/baherhamed/baher-translate/issues"
+  },
+  "homepage": "https://github.com/baherhamed/baher-translate#readme",
+  "scripts": {
+    "nx": "npx nx",
+    "start": "npx nx serve",
+    "lint": "npx nx lint translate",
+    "reset-nx": "npx nx reset",
+
+    "clean": "npm run reset-nx && if exist dist rmdir /s /q dist",
+    "version-translate:patch": "npm version patch --prefix translate --no-git-tag-version",
+    "version-translate:minor": "npm version minor --prefix translate --no-git-tag-version",
+    "version-translate:major": "npm version major --prefix translate --no-git-tag-version",
+    "build-translate": "npx nx build translate && node -e \"require('fs').copyFileSync('LICENSE','dist/translate/LICENSE')\"",
+    "publish-translate:npm": "cd dist\\translate && del /q *.tgz 2>nul & npm publish --registry=https://registry.npmjs.org/",
+    "release": "npm run clean && npm run build-translate && npm run publish-translate:npm",
+    "release:patch": "npm run version-translate:patch && npm run release",
+    "release:minor": "npm run version-translate:minor && npm run release",
+    "release:major": "npm run version-translate:major && npm run release"
+  },
+  "dependencies": {
+    "@angular/common": "^20.0.0",
+    "@angular/compiler": "^20.0.0",
+    "@angular/core": "^20.0.0",
+    "@angular/forms": "^20.0.0",
+    "@angular/platform-browser": "^20.0.0",
+    "@angular/router": "^20.0.0",
+    "rxjs": "^7.8.2"
+  },
+  "devDependencies": {
+    "@angular-devkit/core": "^20.0.0",
+    "@angular-devkit/schematics": "^20.0.0",
+    "@angular/cli": "^20.0.0",
+    "@angular/compiler-cli": "^20.0.0",
+    "@angular/language-service": "^20.0.0",
+    "@eslint/js": "^9.8.0",
+    "@nx/angular": "^22.7.5",
+    "@nx/eslint": "22.7.5",
+    "@nx/eslint-plugin": "22.7.5",
+    "@nx/js": "22.7.5",
+    "@nx/workspace": "22.7.5",
+    "@schematics/angular": "^20.0.0",
+    "@swc-node/register": "~1.11.1",
+    "@swc/core": "~1.15.5",
+    "@swc/helpers": "~0.5.18",
+    "@typescript-eslint/utils": "^8.40.0",
+    "angular-eslint": "^20.0.0",
+    "autoprefixer": "^10.4.0",
+    "eslint": "^9.8.0",
+    "eslint-config-prettier": "^10.0.0",
+    "jsonc-eslint-parser": "^2.1.0",
+    "ng-packagr": "^20.0.0",
+    "nx": "22.7.5",
+    "postcss": "^8.4.5",
+    "prettier": "~3.6.2",
+    "tslib": "^2.3.0",
+    "typescript": "~5.9.2",
+    "typescript-eslint": "^8.40.0"
+  },
+  "nx": {
+    "includedScripts": []
+  }
+}
